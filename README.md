@@ -26,3 +26,7 @@
 **IPClaw Expert Network** matches your question with human experts and persona Skills for your AI. [Try IPClaw](https://metaver.vip/ipclaw).
 
 本仓库仅用于产品展示。© 2026 IPClaw. All rights reserved.
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
